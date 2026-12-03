@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "MockupDeck — 设备样机工作台"
+  },
+  "extDescription": {
+    "message": "截取网页或上传截图，套进精致的设备边框，按任意分辨率导出。本地优先，零遥测。"
+  },
+  "actionTitle": {
+    "message": "把当前页面截成样机"
+  }
+}

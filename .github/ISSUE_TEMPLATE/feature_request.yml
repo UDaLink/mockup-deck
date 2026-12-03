@@ -1,0 +1,51 @@
+name: Feature request
+description: Propose a capability, workflow improvement or new device frame.
+title: 'feat: '
+labels: ['enhancement', 'needs-triage']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe the workflow problem before the solution. "I need to produce X for Y" is the most useful starting point.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to produce, and where does MockupDeck get in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the smallest useful version. UI sketches are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other tools, manual steps or workarounds you have tried.
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Editor UI
+        - Capture
+        - Export
+        - Device frames
+        - Storage / project files
+        - Documentation
+        - Distribution
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and discussions first.
+          required: true

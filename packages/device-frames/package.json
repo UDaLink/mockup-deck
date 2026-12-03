@@ -1,0 +1,42 @@
+{
+  "name": "@mockup-deck/device-frames",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "sideEffects": false,
+  "description": "Parametric SVG device frames for MockupDeck, compiled from declarative specs.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mockup-deck/mockup-deck.git",
+    "directory": "packages/device-frames"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./specs": {
+      "types": "./src/specs/index.ts",
+      "default": "./src/specs/index.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsx scripts/generate.ts",
+    "preview": "tsx scripts/generate.ts --open",
+    "typecheck": "tsc --noEmit",
+    "sheet": "tsx scripts/contact-sheet.ts"
+  },
+  "dependencies": {
+    "@mockup-deck/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "sharp": "0.35.6"
+  }
+}

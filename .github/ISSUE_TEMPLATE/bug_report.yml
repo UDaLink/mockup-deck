@@ -1,0 +1,72 @@
+name: Bug report
+description: Report a reproducible rendering, capture or export problem.
+title: 'bug: '
+labels: ['bug', 'needs-triage']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make MockupDeck reliable. Please include a minimal scene or exported project when possible.
+  - type: input
+    id: chrome-version
+    attributes:
+      label: Chrome version
+      description: From `chrome://version` (first line).
+      placeholder: 'Google Chrome 158.0.8127.88'
+    validations:
+      required: true
+  - type: input
+    id: extension-version
+    attributes:
+      label: MockupDeck version
+      description: From `chrome://extensions` or the editor.
+      placeholder: '0.1.0'
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: 'macOS 15.6 / Windows 11 / Ubuntu 24.04'
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps starting from a fresh editor tab.
+      placeholder: |
+        1. Open a page and capture a 800×600 region
+        2. Switch the frame to iPhone 15 Pro
+        3. Export at 2× as PNG
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Screenshots or the exported PNG are very helpful.
+    validations:
+      required: true
+  - type: textarea
+    id: project
+    attributes:
+      label: Minimal project (optional)
+      description: Drag a `.mockup.json` file here after removing private screenshots and text.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: I removed private or confidential content from attachments.
+          required: true

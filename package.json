@@ -1,0 +1,56 @@
+{
+  "name": "mockup-deck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Turn screenshots into polished device mockups, right inside Chrome.",
+  "license": "MIT",
+  "packageManager": "pnpm@10.23.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @mockup-deck/extension dev",
+    "build": "pnpm build:frames && pnpm --filter @mockup-deck/extension build",
+    "build:frames": "pnpm --filter @mockup-deck/device-frames build",
+    "zip": "pnpm build && pnpm --filter @mockup-deck/extension zip",
+    "test": "pnpm --filter @mockup-deck/core test",
+    "test:coverage": "pnpm --filter @mockup-deck/core test:coverage",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "icons": "node scripts/generate-icons.mjs",
+    "prepare": "simple-git-hooks || true"
+  },
+  "devDependencies": {
+    "@changesets/cli": "3.1.0",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "eslint": "9.39.5",
+    "lint-staged": "17.6.3",
+    "prettier": "3.10.2",
+    "sharp": "0.35.6",
+    "simple-git-hooks": "2.14.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,mjs,cjs}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md,yml,yaml,css,html}": [
+      "prettier --write"
+    ]
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm lint-staged",
+    "commit-msg": "pnpm commitlint --edit $1"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp"
+    ]
+  }
+}

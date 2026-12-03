@@ -1,0 +1,34 @@
+{
+  "name": "@mockup-deck/core",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "sideEffects": false,
+  "description": "Headless scene model, canvas renderer and export pipeline for MockupDeck.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mockup-deck/mockup-deck.git",
+    "directory": "packages/core"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "5.1.2",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}

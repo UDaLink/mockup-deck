@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "MockupDeck — Device Mockup Studio"
+  },
+  "extDescription": {
+    "message": "Capture a page or upload a screenshot, wrap it in a polished device frame, and export at any resolution. Local-first, zero telemetry."
+  },
+  "actionTitle": {
+    "message": "Capture this page as a mockup"
+  }
+}

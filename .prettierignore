@@ -1,0 +1,10 @@
+node_modules
+dist
+.output
+.wxt
+coverage
+pnpm-lock.yaml
+*.zip
+packages/device-frames/src/generated
+packages/device-frames/preview.html
+packages/device-frames/preview-sheet.png

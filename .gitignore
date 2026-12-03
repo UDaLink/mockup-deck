@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# builds
+dist/
+.output/
+.wxt/
+*.zip
+coverage/
+storybook-static/
+
+# misc
+.DS_Store
+*.log
+*.local
+.env
+.env.*
+!.env.example
+.vscode/*
+!.vscode/extensions.json
+.idea/
