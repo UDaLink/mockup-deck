@@ -30,13 +30,17 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build and zip Chrome and Edge extensions
-        run: pnpm zip && pnpm zip:edge
+        run: |
+          pnpm zip
+          pnpm zip:edge
+          mkdir -p release
+          cp apps/extension/.output/*.zip release/
 
       - name: Upload release archive
         uses: actions/upload-artifact@v4
         with:
           name: mockup-deck-release
-          path: apps/extension/.output/*.zip
+          path: release/*.zip
           if-no-files-found: error
           retention-days: 30
 
@@ -45,6 +49,6 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           name: ${{ github.ref_name }}
-          files: apps/extension/.output/*.zip
+          files: release/*.zip
           generate_release_notes: true
           fail_on_unmatched_files: true
