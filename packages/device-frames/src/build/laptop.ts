@@ -14,7 +14,7 @@ export function buildLaptop(spec: LaptopSpec): BuiltFrame {
   const padding = spec.padding ?? 16;
   const { width: bw, height: bh, radius: bodyRadius } = spec.body;
   const overhang = Math.round(bw * 0.05);
-  const deckHeight = Math.max(110, Math.round(bh * 0.155));
+  const deckHeight = Math.max(180, Math.round(bh * 0.27));
   const bx = padding + overhang;
   const by = padding;
   const W = bw + padding * 2 + overhang * 2;
@@ -111,11 +111,11 @@ function keyboardMarkup(
 ): string {
   const rows = 5;
   const cols = 14;
-  const keyboardWidth = bodyWidth * 0.76;
-  const keyboardHeight = deckHeight * 0.5;
+  const keyboardWidth = bodyWidth * 0.74;
+  const keyboardHeight = deckHeight * 0.56;
   const x = cx - keyboardWidth / 2;
   const y = deckTop + deckHeight * 0.14;
-  const gap = 2.2;
+  const gap = 2.6;
   const keyWidth = (keyboardWidth - gap * (cols - 1)) / cols;
   const keyHeight = (keyboardHeight - gap * (rows - 1)) / rows;
   const parts = [
@@ -153,9 +153,9 @@ function trackpadMarkup(
   bodyWidth: number,
 ): string {
   const width = bodyWidth * 0.34;
-  const height = deckHeight * 0.22;
+  const height = deckHeight * 0.24;
   const x = cx - width / 2;
-  const y = deckTop + deckHeight * 0.72;
+  const y = deckTop + deckHeight * 0.71;
   return [
     `<rect x="${round(x)}" y="${round(y)}" width="${round(width)}" height="${round(
       height,
