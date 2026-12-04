@@ -44,6 +44,7 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
+          name: ${{ github.ref_name }}
           files: apps/extension/.output/*.zip
           generate_release_notes: true
           fail_on_unmatched_files: true

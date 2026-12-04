@@ -8,9 +8,9 @@ metadata; the extension source is identical.
 - **Name:** MockupDeck — Device Mockup Studio
 - **Category:** Productivity
 - **Language:** English (primary), Simplified Chinese
-- **Homepage:** https://github.com/mockup-deck/mockup-deck
-- **Support:** https://github.com/mockup-deck/mockup-deck/issues
-- **Privacy policy:** https://github.com/mockup-deck/mockup-deck/blob/main/docs/privacy.md
+- **Homepage:** https://github.com/UDaLink/mockup-deck
+- **Support:** https://github.com/UDaLink/mockup-deck/issues
+- **Privacy policy:** https://github.com/UDaLink/mockup-deck/blob/main/docs/privacy.md
 - **Pricing:** Free, no in-app purchases
 
 ## Short description (≤132 characters)

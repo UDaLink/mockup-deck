@@ -1,5 +1,7 @@
 # MockupDeck
 
+[![CI](https://github.com/UDaLink/mockup-deck/actions/workflows/ci.yml/badge.svg)](https://github.com/UDaLink/mockup-deck/actions/workflows/ci.yml) [![Release](https://github.com/UDaLink/mockup-deck/actions/workflows/release.yml/badge.svg)](https://github.com/UDaLink/mockup-deck/actions/workflows/release.yml)
+
 **把截图变成精致的产品展示图 —— 直接在 Chrome 里完成。**
 
 [English](./README.md) · [架构说明](./docs/architecture.md) · [路线图](./docs/roadmap.md) · [参与贡献](./CONTRIBUTING.md) · [更新日志](./CHANGELOG.md)

@@ -54,5 +54,13 @@
       "esbuild",
       "sharp"
     ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UDaLink/mockup-deck.git"
+  },
+  "homepage": "https://github.com/UDaLink/mockup-deck",
+  "bugs": {
+    "url": "https://github.com/UDaLink/mockup-deck/issues"
   }
 }

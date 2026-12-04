@@ -1,5 +1,7 @@
 # MockupDeck
 
+[![CI](https://github.com/UDaLink/mockup-deck/actions/workflows/ci.yml/badge.svg)](https://github.com/UDaLink/mockup-deck/actions/workflows/ci.yml) [![Release](https://github.com/UDaLink/mockup-deck/actions/workflows/release.yml/badge.svg)](https://github.com/UDaLink/mockup-deck/actions/workflows/release.yml)
+
 **Turn screenshots into polished device mockups — right inside Chrome.**
 
 [中文说明](./README.zh-CN.md) · [Architecture](./docs/architecture.md) · [Contributing](./CONTRIBUTING.md) · [Changelog](./CHANGELOG.md)

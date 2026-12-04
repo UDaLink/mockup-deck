@@ -4,7 +4,7 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
-## [0.1.0] — 2026-12-03
+## [0.1.0] — 2026-12-04
 
 ### Added
 
@@ -33,4 +33,4 @@ All notable changes to this project are documented here. The format follows
 - Switching frames refits the device to the canvas instead of preserving an unusable width from
   the previous aspect ratio.
 
-[0.1.0]: https://github.com/mockup-deck/mockup-deck/releases/tag/v0.1.0
+[0.1.0]: https://github.com/UDaLink/mockup-deck/releases/tag/v0.1.0

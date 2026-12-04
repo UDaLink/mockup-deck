@@ -8,7 +8,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mockup-deck/mockup-deck.git",
+    "url": "git+https://github.com/UDaLink/mockup-deck.git",
     "directory": "packages/device-frames"
   },
   "exports": {
@@ -38,5 +38,9 @@
     "tsx": "4.23.15",
     "typescript": "5.9.3",
     "sharp": "0.35.6"
+  },
+  "homepage": "https://github.com/UDaLink/mockup-deck/tree/main/packages/device-frames",
+  "bugs": {
+    "url": "https://github.com/UDaLink/mockup-deck/issues"
   }
 }

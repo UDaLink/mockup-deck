@@ -42,6 +42,6 @@ explicit policy update and user consent before release.
 ## Contact
 
 Questions about this policy: open a GitHub Discussion or a private security advisory at
-<https://github.com/mockup-deck/mockup-deck/security/advisories/new>.
+<https://github.com/UDaLink/mockup-deck/security/advisories/new>.
 
 _Last updated: 2026-12-04._
