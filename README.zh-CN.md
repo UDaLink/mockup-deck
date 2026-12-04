@@ -27,6 +27,8 @@ pnpm build
 
 然后打开 `chrome://extensions`，开启「开发者模式」，选择「加载已解压的扩展程序」，指向 `apps/extension/.output/chrome-mv3`。开发时可用 `pnpm dev` 获得热更新。
 
+Edge 复用同一套源码：`pnpm build:edge` 输出到 `apps/extension/.output/edge-mv3`，在 `edge://extensions` 开启开发者模式后加载即可；`pnpm zip` 与 `pnpm zip:edge` 生成商店安装包。
+
 ## 目录结构
 
 ```
@@ -34,6 +36,10 @@ apps/extension         Chrome MV3 外壳：截图流程 + React 编辑器
 packages/core          无头场景模型、Canvas 渲染器、导出管线（不依赖 chrome.*）
 packages/device-frames 参数化 SVG 边框编译器 + 设备目录（社区贡献入口）
 ```
+
+## 隐私
+
+MockupDeck 采用本地优先设计：截图、草稿和工程文件都留在你的电脑上，无账号、无统计、运行时不发起网络请求。完整说明见[隐私政策](./docs/privacy.md)。
 
 ## 边框授权
 

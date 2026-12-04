@@ -41,6 +41,10 @@ Load the unpacked extension:
 
 For hot-reloading development use `pnpm dev`, which starts WXT in watch mode.
 
+Edge uses the same source: `pnpm build:edge` writes `apps/extension/.output/edge-mv3`, which can be
+loaded from `edge://extensions` with Developer mode enabled. `pnpm zip` and `pnpm zip:edge` produce
+store-ready archives.
+
 ## Project layout
 
 ```
@@ -51,6 +55,12 @@ packages/device-frames Parametric SVG frame compiler + catalog (contribute frame
 
 `packages/core` never imports `chrome.*` or React: it can be unit-tested in Node and reused by a web
 app or CLI later. See [docs/architecture.md](./docs/architecture.md) for the dependency rules.
+
+## Privacy
+
+MockupDeck is local-first by design: screenshots, drafts and project files stay on your machine.
+There are no accounts, analytics or network requests at runtime. Read the full
+[privacy policy](./docs/privacy.md).
 
 ## Frame licensing
 
