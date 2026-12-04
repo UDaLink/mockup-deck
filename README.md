@@ -27,7 +27,13 @@ your machine.
   `.mockup.json` project files you can commit to your repo.
 - **Bilingual UI** — English and Simplified Chinese, following the browser language.
 
-## Install (development)
+## Install
+
+Prebuilt Chrome and Edge archives are attached to each
+[GitHub Release](https://github.com/UDaLink/mockup-deck/releases). Download the archive for your
+browser, unzip it, then load the unpacked folder as described below.
+
+### From source
 
 ```bash
 corepack enable
