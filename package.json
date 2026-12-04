@@ -11,8 +11,10 @@
   "scripts": {
     "dev": "pnpm --filter @mockup-deck/extension dev",
     "build": "pnpm build:frames && pnpm --filter @mockup-deck/extension build",
+    "build:edge": "pnpm build:frames && pnpm --filter @mockup-deck/extension build:edge",
     "build:frames": "pnpm --filter @mockup-deck/device-frames build",
     "zip": "pnpm build && pnpm --filter @mockup-deck/extension zip",
+    "zip:edge": "pnpm build:edge && pnpm --filter @mockup-deck/extension zip:edge",
     "test": "pnpm --filter @mockup-deck/core test",
     "test:coverage": "pnpm --filter @mockup-deck/core test:coverage",
     "typecheck": "pnpm -r typecheck",

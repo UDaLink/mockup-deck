@@ -71,8 +71,11 @@ jobs:
       - name: Build Chrome extension
         run: pnpm build
 
+      - name: Build Edge extension
+        run: pnpm build:edge
+
       - name: Package store archives
-        run: pnpm --filter @mockup-deck/extension zip
+        run: pnpm --filter @mockup-deck/extension zip && pnpm --filter @mockup-deck/extension zip:edge
 
       - name: Upload Chrome build
         uses: actions/upload-artifact@v4
@@ -82,10 +85,18 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
-      - name: Upload store zip
+      - name: Upload Edge build
         uses: actions/upload-artifact@v4
         with:
-          name: mockup-deck-store-zip
+          name: mockup-deck-edge
+          path: apps/extension/.output/edge-mv3
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Upload store zips
+        uses: actions/upload-artifact@v4
+        with:
+          name: mockup-deck-store-zips
           path: apps/extension/.output/*.zip
           if-no-files-found: error
           retention-days: 14
